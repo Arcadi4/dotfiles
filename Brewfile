@@ -9,10 +9,10 @@ tap "skalt/git-cc", trusted: true
 brew "shellcheck"
 # Static checker for GitHub Actions workflow files
 brew "actionlint"
-# C/C++ and Java libraries for Unicode and globalization
-brew "icu4c@78"
 # Core application library for C
 brew "glib"
+# C/C++ and Java libraries for Unicode and globalization
+brew "icu4c@78"
 # Tool for reverse engineering 3rd party, closed, binary Android apps
 brew "apktool"
 # Download with resuming and segmented downloading
@@ -25,8 +25,12 @@ brew "python@3.13"
 brew "asitop"
 # Clone of cat(1) with syntax highlighting and Git integration
 brew "bat"
+# Parser generator
+brew "bison"
 # Resource monitor. C++ version and continuation of bashtop and bpytop
 brew "btop"
+# Object-file caching compiler wrapper
+brew "ccache"
 # Library to render SVG files using Cairo
 brew "librsvg"
 # Versatile and fast Unicode/ASCII/ANSI graphics renderer
@@ -55,6 +59,8 @@ brew "docker"
 brew "docker-compose"
 # Command-line DNS Client for Humans
 brew "doggo"
+# Debian package management system
+brew "dpkg"
 # Disk Usage/Free Utility - a better 'df' alternative
 brew "duf"
 # More intuitive version of du in rust
@@ -85,6 +91,8 @@ brew "git"
 brew "git-filter-repo"
 # Git extension for versioning large files
 brew "git-lfs"
+# GNU Privacy Guard (OpenPGP)
+brew "gnupg"
 # Open source programming language to build simple/reliable/efficient software
 brew "go"
 # Task is a task runner/build tool that aims to be simpler and easier to use
@@ -139,6 +147,8 @@ brew "python@3.14"
 brew "python@3.12"
 # LLM inference in C/C++
 brew "llama.cpp"
+# Next-gen compiler infrastructure
+brew "llvm@15"
 # Rainbows and unicorns in your console!
 brew "lolcat"
 # List USB devices, just like the Linux lsusb command
@@ -155,6 +165,12 @@ brew "makensis"
 brew "markdown"
 # Java-based project management
 brew "maven"
+# Fast and user friendly build system
+brew "meson"
+# Minimalist GNU for Windows and GCC cross-compilers
+brew "mingw-w64"
+# Polyglot runtime manager (asdf rust clone)
+brew "mise"
 # Deep clean and optimize your Mac
 brew "mole"
 # Remote terminal application
@@ -175,6 +191,8 @@ brew "ocaml"
 brew "openssh"
 # Swiss-army knife of markup format conversion
 brew "pandoc"
+# Pinentry for GPG on Mac
+brew "pinentry-mac"
 # Execute binaries from Python packages in isolated environments
 brew "pipx"
 # Package management made easy
@@ -201,6 +219,8 @@ brew "quazip"
 brew "r"
 # Rsync for cloud storage
 brew "rclone"
+# Debian package repository manager
+brew "reprepro"
 # SVG rendering tool and library
 brew "resvg"
 # Search tool like grep and The Silver Searcher
@@ -215,8 +235,6 @@ brew "ruby"
 brew "ruby-lsp"
 # Extremely fast Python linter, written in Rust
 brew "ruff"
-# Safe, concurrent, practical language
-brew "rust"
 # Experimental Rust compiler front-end for IDEs
 brew "rust-analyzer"
 # Rust toolchain installer
@@ -348,8 +366,6 @@ cask "hazeover"
 cask "iina"
 # System monitoring for Apple Silicon
 cask "istatistica-core"
-# Terminal emulator as alternative to Apple's Terminal app
-cask "iterm2"
 # JetBrains tools manager
 cask "jetbrains-toolbox"
 # Find shortcuts for any installed application
@@ -358,8 +374,6 @@ cask "keyclu"
 cask "kitty"
 # Quick Look preview extension for Litematica schematics
 cask "arcadi4/tap/litematicaql", trusted: true
-# Discover, download, and run local LLMs
-cask "lm-studio"
 # Open-source cross-platform alternative to AirDrop
 cask "localsend"
 # Cable-free audio router
@@ -722,6 +736,7 @@ cargo "asm-lsp"
 cargo "ast-grep"
 cargo "bat"
 cargo "bottom"
+cargo "cargo-fframes"
 cargo "cargo-nextest"
 cargo "cargo-update"
 cargo "cmd-wrapped"
