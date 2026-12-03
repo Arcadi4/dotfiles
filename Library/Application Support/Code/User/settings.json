@@ -407,4 +407,6 @@
   "github.copilot.enable": {
     "latex": false,
   },
+  "zig.zls.enabled": "on",
+  "C_Cpp.intelliSenseEngine": "disabled",
 }
