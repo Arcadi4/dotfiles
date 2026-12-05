@@ -65,6 +65,8 @@ brew "dpkg"
 brew "duf"
 # More intuitive version of du in rust
 brew "dust"
+# Lean Theorem Prover installer and version manager
+brew "elan-init"
 # Like neofetch, but much faster because written mostly in C
 brew "fastfetch"
 # Simple, fast and user-friendly alternative to find
@@ -319,8 +321,6 @@ cask "brave-browser"
 cask "chatgpt"
 # Free app that makes your Internet safer
 cask "cloudflare-warp"
-# Tool to run Windows software
-cask "crossover"
 # Download and manage your addons and mods
 cask "curseforge"
 # AI-powered translator
@@ -335,22 +335,39 @@ cask "figma"
 cask "firefox"
 # UI toolkit for building applications for mobile, web and desktop
 cask "flutter"
+# Monospaced coding typeface with ligatures for programming operators
 cask "font-fira-code"
+# Fira Code patched with Nerd Fonts developer icons
 cask "font-fira-code-nerd-font"
+# Multiscript extension of the Fira Sans typeface
 cask "font-firago"
+# Monospaced typeface designed for source code
 cask "font-hack"
+# Monospaced coding face with a tall lowercase and programming ligatures
 cask "font-jetbrains-mono"
+# JetBrains Mono patched with Nerd Fonts developer icons
 cask "font-jetbrains-mono-nerd-font"
+# Brush script typeface for Devanagari and Latin
 cask "font-kalam"
+# Monospaced coding font with programming ligatures
 cask "font-maple-mono"
+# Monospaced coding font with CJK glyphs
 cask "font-maple-mono-cn"
+# Five monospaced coding families with matching character widths
 cask "font-monaspace"
+# Variable versions of the five Monaspace programming typefaces
 cask "font-monaspace-var"
+# Font of status line separators and symbols for Powerline
 cask "font-powerline-symbols"
+# Sans serif and coding typefaces for Chinese, Japanese and Korean
 cask "font-sarasa-gothic"
+# SF Mono with Powerline status line symbols
 cask "font-sf-mono-for-powerline"
+# Condensed, oblique sans serif for Simplified Chinese
 cask "font-smiley-sans"
+# Source Code Pro with Powerline status line symbols
 cask "font-source-code-pro-for-powerline"
+# Icon-only font providing Nerd Fonts symbols for terminal fallback
 cask "font-symbols-only-nerd-font"
 # Terminal emulator that uses platform-native UI and GPU acceleration
 cask "ghostty"
@@ -585,7 +602,6 @@ vscode "mike-co.import-sorter"
 vscode "mikestead.dotenv"
 vscode "miku3920.vscode-render-special-chars"
 vscode "minecraftcommands.syntax-mcfunction"
-vscode "mintlify.document"
 vscode "misodee.vscode-nbt"
 vscode "mjstudio.db-viewer"
 vscode "monokai.theme-monokai-pro-vscode"
@@ -715,6 +731,7 @@ vscode "zarifprogrammer.tailwind-snippets"
 vscode "zhuangtongfa.material-theme"
 vscode "ziglang.vscode-zig"
 vscode "zignd.html-css-class-completion"
+go "golang.org/x/perf/cmd/benchstat"
 go "github.com/Arcadi4/bililive-cli"
 go "golang.org/x/tools/cmd/callgraph"
 go "github.com/KyleBanks/depth/cmd/depth"
@@ -732,6 +749,7 @@ go "github.com/Zxilly/go-size-analyzer/cmd/gsa"
 go "github.com/AlexanderGrooff/mermaid-ascii"
 go "honnef.co/go/tools/cmd/staticcheck"
 go "mvdan.cc/unparam"
+cargo "agent-blame"
 cargo "asm-lsp"
 cargo "ast-grep"
 cargo "bat"
